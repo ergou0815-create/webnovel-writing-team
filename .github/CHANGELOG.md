@@ -4,6 +4,13 @@
 
 本项目的所有重要变更记录在此文件。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [1.0.1] - 2026-12-15
+
+### 变更
+- 上传包版本号递增至 1.0.1（平台要求新上传的包内版本号必须大于当前最新版本 1.0.0）
+- 内容与 1.0.0 审核整改一致：README 与头像说明为纯使用者向，开发向文档仅在 `.github/`（不进上传包）
+- 重新打包上传包：55 文件 / 顶层 `webnovel-serial-team/`
+
 ## [1.0.0] - 2026-12-15
 
 ### 新增
