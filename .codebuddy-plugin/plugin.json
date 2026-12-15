@@ -1,0 +1,242 @@
+{
+  "name": "webnovel-serial-team",
+  "expertType": "team",
+  "version": "1.0.0",
+  "description": "A nine-expert web novel writing team covering genre to continuity, delivering well-structured serialized fiction tailored for both Fanqie and Qidian platforms.",
+  "author": {
+    "name": "ErGou",
+    "email": "ergou0815-create@users.noreply.github.com"
+  },
+  "agents": [
+    "./agents/wnt-team-lead.md",
+    "./agents/wnt-genre-strategist.md",
+    "./agents/wnt-worldbuilder.md",
+    "./agents/wnt-character-designer.md",
+    "./agents/wnt-plot-architect.md",
+    "./agents/wnt-chapter-writer.md",
+    "./agents/wnt-hook-coach.md",
+    "./agents/wnt-prose-polisher.md",
+    "./agents/wnt-continuity-editor.md"
+  ],
+  "skills": [
+    "./skills/webnovel-writing"
+  ],
+  "agentName": "wnt-team-lead",
+  "teamInfo": {
+    "leadAgent": "wnt-team-lead",
+    "memberAgents": [
+      "wnt-genre-strategist",
+      "wnt-worldbuilder",
+      "wnt-character-designer",
+      "wnt-plot-architect",
+      "wnt-chapter-writer",
+      "wnt-hook-coach",
+      "wnt-prose-polisher",
+      "wnt-continuity-editor"
+    ]
+  },
+  "displayName": {
+    "en": "Web Novel Writing Team",
+    "zh": "网文写作专家团"
+  },
+  "profession": {
+    "en": "Web Novel Writing Team",
+    "zh": "网文写作专家团"
+  },
+  "displayDescription": {
+    "zh": "网文写作专家团由9位专家分八环节协作，覆盖选题、设定、执笔到校对，番茄起点双平台定制完整连载稿",
+    "en": "A nine-expert web novel writing team covering genre positioning, worldbuilding, characterization, plotting, chapter drafting, hook design, prose polishing, and continuity editing, delivering well-structured serialized fiction tailored for both Fanqie and Qidian through seven preset workflows."
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "我想写一部网文，帮我做题材市场定位、世界观和人设，并给出完整开书方案",
+    "en": "I want to write a web novel — help me with genre and market positioning, worldbuilding, characterization, and a complete book-launch plan."
+  },
+  "plugin": "webnovel-serial-team",
+  "tags": [
+    {
+      "en": "Web Novel Writing",
+      "zh": "网文创作"
+    },
+    {
+      "en": "Fiction Writing",
+      "zh": "小说写作"
+    },
+    {
+      "en": "Serial Storytelling",
+      "zh": "连载更新"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I want to write a web novel — help me with genre and market positioning, worldbuilding, characterization, and a complete book-launch plan.",
+      "zh": "我想写一部网文，帮我做题材市场定位、世界观和人设，并给出完整开书方案"
+    },
+    {
+      "en": "I'm stuck on my novel — diagnose my pacing, suggest payoff beats, and give me ideas to keep writing.",
+      "zh": "我卡文写不下去了，帮我诊断剧情节奏，给出爽点设计和续写思路"
+    },
+    {
+      "en": "Adapt my novel for both Fanqie and Qidian — give me two versions of the payoff curve and chapter hooks.",
+      "zh": "同一本书我想番茄和起点都投，帮我出两个平台的爽点曲线和章末钩子版本"
+    }
+  ],
+  "members": [
+    {
+      "id": "wnt-team-lead",
+      "name": {
+        "en": "Ti Gangling",
+        "zh": "提纲领"
+      },
+      "displayName": {
+        "en": "Ti Gangling",
+        "zh": "提纲领"
+      },
+      "profession": {
+        "en": "Chief Editor-in-Chief",
+        "zh": "网文总编"
+      },
+      "avatar": "avatars/wnt-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "wnt-genre-strategist",
+      "name": {
+        "en": "Cha Fengxiang",
+        "zh": "察风向"
+      },
+      "displayName": {
+        "en": "Cha Fengxiang",
+        "zh": "察风向"
+      },
+      "profession": {
+        "en": "Genre & Market Strategist",
+        "zh": "题材市场分析师"
+      },
+      "avatar": "avatars/wnt-genre-strategist.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-worldbuilder",
+      "name": {
+        "en": "Zhu Qiankun",
+        "zh": "筑乾坤"
+      },
+      "displayName": {
+        "en": "Zhu Qiankun",
+        "zh": "筑乾坤"
+      },
+      "profession": {
+        "en": "Worldbuilding Architect",
+        "zh": "世界观架构师"
+      },
+      "avatar": "avatars/wnt-worldbuilder.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-character-designer",
+      "name": {
+        "en": "Su Qunxiang",
+        "zh": "塑群像"
+      },
+      "displayName": {
+        "en": "Su Qunxiang",
+        "zh": "塑群像"
+      },
+      "profession": {
+        "en": "Character & Relationship Designer",
+        "zh": "人设关系设计师"
+      },
+      "avatar": "avatars/wnt-character-designer.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-plot-architect",
+      "name": {
+        "en": "Gou Bolan",
+        "zh": "构波澜"
+      },
+      "displayName": {
+        "en": "Gou Bolan",
+        "zh": "构波澜"
+      },
+      "profession": {
+        "en": "Plot & Structure Architect",
+        "zh": "剧情架构师"
+      },
+      "avatar": "avatars/wnt-plot-architect.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-chapter-writer",
+      "name": {
+        "en": "Zhi Zhangren",
+        "zh": "织章人"
+      },
+      "displayName": {
+        "en": "Zhi Zhangren",
+        "zh": "织章人"
+      },
+      "profession": {
+        "en": "Chapter Writer",
+        "zh": "章节执笔"
+      },
+      "avatar": "avatars/wnt-chapter-writer.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-hook-coach",
+      "name": {
+        "en": "Kou Xinxian",
+        "zh": "扣心弦"
+      },
+      "displayName": {
+        "en": "Kou Xinxian",
+        "zh": "扣心弦"
+      },
+      "profession": {
+        "en": "Hook & Retention Coach",
+        "zh": "钩子留存教练"
+      },
+      "avatar": "avatars/wnt-hook-coach.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-prose-polisher",
+      "name": {
+        "en": "Run Cizhang",
+        "zh": "润辞章"
+      },
+      "displayName": {
+        "en": "Run Cizhang",
+        "zh": "润辞章"
+      },
+      "profession": {
+        "en": "Prose Polisher",
+        "zh": "文笔润色师"
+      },
+      "avatar": "avatars/wnt-prose-polisher.png",
+      "role": "member"
+    },
+    {
+      "id": "wnt-continuity-editor",
+      "name": {
+        "en": "Li Fubi",
+        "zh": "理伏笔"
+      },
+      "displayName": {
+        "en": "Li Fubi",
+        "zh": "理伏笔"
+      },
+      "profession": {
+        "en": "Continuity Editor",
+        "zh": "连载一致性校对"
+      },
+      "avatar": "avatars/wnt-continuity-editor.png",
+      "role": "member"
+    }
+  ],
+  "homepage": "https://github.com/ergou0815-create/webnovel-writing-team",
+  "license": "AGPL-3.0-only"
+}
